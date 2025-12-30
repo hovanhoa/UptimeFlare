@@ -54,6 +54,97 @@ const workerConfig: WorkerConfig = {
       // [OPTIONAL] if true, the check will fallback to local if the specified proxy is down
       // checkProxyFallback: true,
     },
+    {
+      id: 'insight.hovanhoa.net',
+      name: 'insight.hovanhoa.net',
+      method: 'GET',
+      target: 'https://insight.hovanhoa.net',
+      tooltip: 'https://insight.hovanhoa.net',
+      statusPageLink: 'https://status.hovanhoa.net',
+      expectedCodes: [200],
+      timeout: 10000,
+      headers: {
+        'User-Agent': 'Uptimeflare',
+      },
+    },
+    {
+      id: 'gallery.hovanhoa.net',
+      name: 'gallery.hovanhoa.net',
+      method: 'GET',
+      target: 'https://gallery.hovanhoa.net',
+      tooltip: 'https://gallery.hovanhoa.net',
+      statusPageLink: 'https://status.hovanhoa.net',
+      expectedCodes: [200],
+      timeout: 10000,
+      headers: {
+        'User-Agent': 'Uptimeflare',
+      },
+    },
+    {
+      id: 'status.hovanhoa.net',
+      name: 'status.hovanhoa.net',
+      method: 'GET',
+      target: 'https://status.hovanhoa.net',
+      tooltip: 'https://status.hovanhoa.net',
+      statusPageLink: 'https://status.hovanhoa.net',
+      expectedCodes: [200],
+      timeout: 10000,
+      headers: {
+        'User-Agent': 'Uptimeflare',
+      },
+    },
+    {
+      id: 'chatbot.hovanhoa.net',
+      name: 'chatbot.hovanhoa.net',
+      method: 'GET',
+      target: 'https://chatbot.hovanhoa.net',
+      tooltip: 'https://chatbot.hovanhoa.net',
+      statusPageLink: 'https://status.hovanhoa.net',
+      expectedCodes: [200],
+      timeout: 10000,
+      headers: {
+        'User-Agent': 'Uptimeflare',
+      },
+    },
+    {
+      id: 'voicebot.hovanhoa.net',
+      name: 'voicebot.hovanhoa.net',
+      method: 'GET',
+      target: 'https://voicebot.hovanhoa.net',
+      tooltip: 'https://voicebot.hovanhoa.net',
+      statusPageLink: 'https://status.hovanhoa.net',
+      expectedCodes: [200],
+      timeout: 10000,
+      headers: {
+        'User-Agent': 'Uptimeflare',
+      },
+    },
+    {
+      id: 'hovanhoa.github.io',
+      name: 'hovanhoa.github.io',
+      method: 'GET',
+      target: 'https://hovanhoa.github.io',
+      tooltip: 'https://hovanhoa.github.io',
+      statusPageLink: 'https://status.hovanhoa.net',
+      expectedCodes: [200],
+      timeout: 10000,
+      headers: {
+        'User-Agent': 'Uptimeflare',
+      },
+    },
+    {
+      id: 'hovanhoa.github.io/upptime',
+      name: 'hovanhoa.github.io/upptime',
+      method: 'GET',
+      target: 'https://hovanhoa.github.io/upptime',
+      tooltip: 'https://hovanhoa.github.io/upptime',
+      statusPageLink: 'https://status.hovanhoa.net',
+      expectedCodes: [200],
+      timeout: 10000,
+      headers: {
+        'User-Agent': 'Uptimeflare',
+      },
+    },
     // Example TCP Monitor
   ],
   // [Optional] Notification settings
@@ -101,21 +192,21 @@ const workerConfig: WorkerConfig = {
 // const maintenances: MaintenanceConfig[] = []
 
 const maintenances: MaintenanceConfig[] = [
-  {
-    // [Optional] Monitor IDs to be affected by this maintenance
-    monitors: ['hovanhoa.net'],
-    // [Optional] default to "Scheduled Maintenance" if not specified
-    title: 'Test Maintenance',
-    // Description of the maintenance, will be shown at status page
-    body: 'This is a test maintenance, server software upgrade',
-    // Start time of the maintenance, in UNIX timestamp or ISO 8601 format
-    start: '2020-01-01T00:00:00+08:00',
-    // [Optional] end time of the maintenance, in UNIX timestamp or ISO 8601 format
-    // if not specified, the maintenance will be considered as on-going
-    end: '2050-01-01T00:00:00+08:00',
-    // [Optional] color of the maintenance alert at status page, default to "yellow"
-    color: 'blue',
-  },
+  // {
+  //   // [Optional] Monitor IDs to be affected by this maintenance
+  //   monitors: ['hovanhoa.net'],
+  //   // [Optional] default to "Scheduled Maintenance" if not specified
+  //   title: 'Test Maintenance',
+  //   // Description of the maintenance, will be shown at status page
+  //   body: 'This is a test maintenance, server software upgrade',
+  //   // Start time of the maintenance, in UNIX timestamp or ISO 8601 format
+  //   start: '2020-01-01T00:00:00+08:00',
+  //   // [Optional] end time of the maintenance, in UNIX timestamp or ISO 8601 format
+  //   // if not specified, the maintenance will be considered as on-going
+  //   end: '2050-01-01T00:00:00+08:00',
+  //   // [Optional] color of the maintenance alert at status page, default to "yellow"
+  //   color: 'blue',
+  // },
 ]
 
 // Don't edit this line
